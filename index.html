@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jimmy Moore</title>
-<meta name="description" content="Jimmy Moore, Principal Data Engineer: data pipelines, MLOps and AI systems on GCP and AWS, plus tools for Disney Lorcana players.">
+<meta name="description" content="Jimmy Moore, Principal Data Engineer: data pipelines, MLOps and AI systems on GCP and AWS, plus tools for Disney Lorcana players and small browser games.">
 <link rel="canonical" href="https://clesiemo3.com/">
 <style>
   :root {
@@ -34,7 +34,8 @@
     main, .cols { grid-template-columns: 3fr 2fr; }
     .work { grid-column: 1 / -1; }
   }
-  main > section { min-width: 0; }
+  main > section, .side { min-width: 0; }
+  .side { display: grid; gap: 48px; align-content: start; }
   ul { list-style: none; margin: 0; padding: 0; }
   li { border-top: 1px solid var(--border); }
   .tools a { display: block; padding: 14px 0; text-decoration: none; color: inherit; }
@@ -60,7 +61,7 @@
 <div class="page">
   <header>
     <h1>Jimmy Moore</h1>
-    <p class="intro">I'm a Principal Data Engineer at Object Computing, building data pipelines, MLOps platforms and AI systems on GCP and AWS. In my spare time I make tools for Disney Lorcana players.</p>
+    <p class="intro">I'm a Principal Data Engineer at Object Computing, building data pipelines, MLOps platforms and AI systems on GCP and AWS. In my spare time I make tools for Disney Lorcana players and small browser games.</p>
     <nav class="links" aria-label="Profiles">
       <a href="https://github.com/clesiemo3">GitHub</a>
       <a href="https://www.linkedin.com/in/clesiemo3">LinkedIn</a>
@@ -104,11 +105,21 @@
       <p class="more"><a href="/lorcana/">All Lorcana tools</a></p>
     </section>
 
+    <div class="side">
+    <section aria-labelledby="games">
+      <h2 id="games">Games</h2>
+      <ul class="tools">
+        <li><a href="/games/catnap-quilt/"><b>Catnap Quilt</b><span>A logic puzzle about sleepy cats and the dogs who want their spot. New quilt every day.</span></a></li>
+      </ul>
+      <p class="more"><a href="/games/">All games</a></p>
+    </section>
+
     <section aria-labelledby="github">
       <h2 id="github">Recent GitHub work</h2>
       <ul class="commits" id="commits"><li class="muted">Loading recent commits…</li></ul>
       <p class="more"><a href="https://github.com/clesiemo3?tab=repositories">All repositories</a></p>
     </section>
+    </div>
   </main>
 
   <footer>
