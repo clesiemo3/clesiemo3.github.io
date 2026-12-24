@@ -1,3 +1,164 @@
----
-layout: default
----
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jimmy Moore</title>
+<meta name="description" content="Jimmy Moore, Principal Data Engineer: data pipelines, MLOps and AI systems on GCP and AWS, plus tools for Disney Lorcana players.">
+<link rel="canonical" href="https://clesiemo3.com/">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #faf8f4; --text: #1f1d1a; --muted: #6b665e; --border: #e6e1d8; --accent: #6a3fa0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15131a; --text: #ece8f1; --muted: #a29cab; --border: #332e3b; --accent: #c3a3ec; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  .page { max-width: 1040px; margin: 0 auto; padding: 56px 20px 32px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); line-height: 1.05; letter-spacing: -.03em; margin: 0; }
+  h2 { font-size: 1.2rem; line-height: 1.3; margin: 0 0 8px; }
+  p { margin: 0; }
+  .intro { font-size: 1.1rem; margin-top: 14px; max-width: 34em; }
+  .links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 12px; }
+  .links a { padding: 8px 0; font-weight: 600; }
+  main { display: grid; gap: 48px 64px; margin-top: 48px; }
+  .cols { display: grid; gap: 48px 64px; }
+  @media (min-width: 860px) {
+    main, .cols { grid-template-columns: 3fr 2fr; }
+    .work { grid-column: 1 / -1; }
+  }
+  main > section { min-width: 0; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { border-top: 1px solid var(--border); }
+  .tools a { display: block; padding: 14px 0; text-decoration: none; color: inherit; }
+  .tools b { color: var(--accent); }
+  .tools a:hover b { text-decoration: underline; }
+  .tools span, .muted, time { color: var(--muted); font-size: .92rem; }
+  .tools span { display: block; }
+  .commits li { padding: 12px 0; overflow-wrap: anywhere; }
+  .commits a { color: inherit; text-decoration: none; }
+  .commits a:hover { color: var(--accent); text-decoration: underline; }
+  .commits p { color: var(--muted); font-size: .88rem; }
+  h3 { font-size: 1rem; margin: 0; }
+  .work li { padding: 14px 0; }
+  .work li p { color: var(--muted); font-size: .92rem; max-width: 36em; }
+  .facts { border-top: 1px solid var(--border); padding: 14px 0; }
+  .more { margin-top: 12px; }
+  .more a { display: inline-block; padding: 6px 0; font-weight: 600; }
+  footer { margin-top: 56px; color: var(--muted); font-size: .8rem; }
+  footer p + p { margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>Jimmy Moore</h1>
+    <p class="intro">I'm a Principal Data Engineer at Object Computing, building data pipelines, MLOps platforms and AI systems on GCP and AWS. In my spare time I make tools for Disney Lorcana players.</p>
+    <nav class="links" aria-label="Profiles">
+      <a href="https://github.com/clesiemo3">GitHub</a>
+      <a href="https://www.linkedin.com/in/clesiemo3">LinkedIn</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="work" aria-labelledby="work">
+      <div class="cols">
+        <div>
+        <h2 id="work">Selected work</h2>
+        <ul class="projects">
+          <li><h3>Railroad safety</h3><p>Built the data pipeline and classification model that trace the root causes of Positive Train Control problems, plus Apache Beam pipelines that run machine learning at scale. The work led to a product, <a href="https://xtrack.ai/">Xtrack.ai</a>.</p></li>
+          <li><h3>Government data</h3><p>Modernized ingestion for hundreds of datasets and moved it to AWS GovCloud with ECS, Lambda, Step Functions and Terraform.</p></li>
+          <li><h3>Healthcare data</h3><p>Designed HIPAA-compliant infrastructure, with PySpark and Dataflow pipelines feeding a BigQuery warehouse.</p></li>
+          <li><h3>Seed recommendations</h3><p>Technical designer for the placement and portfolio models behind the Seed Advisor machine learning platform.</p></li>
+        </ul>
+        </div>
+        <div>
+          <h2>Experience</h2>
+          <ul class="jobs">
+            <li><h3>Object Computing</h3><p>Principal Data Engineer and team lead, 2019 to now. Joined as Big Data Engineer.</p></li>
+            <li><h3>The Climate Corporation</h3><p>Data Engineer to Staff Scientific Software Engineer, 2016 to 2019</p></li>
+            <li><h3>Monsanto</h3><p>Support and analyst contracts, then Data Engineer, 2013 to 2016</p></li>
+          </ul>
+          <p class="muted facts">Mostly working in Python, SQL, Spark, Beam, Terraform, Kubernetes, BigQuery, Vertex AI and SageMaker.</p>
+          <p class="muted facts">Co-inventor on two US patents for predicting which seeds will do best in which fields: <a href="https://patents.google.com/patent/US11593674B2/en">11,593,674</a> and <a href="https://patents.google.com/patent/US12039463B2/en">12,039,463</a>. Also granted in <a href="https://patents.google.com/patent/EP3871160B1/en">Europe</a> and <a href="https://patents.google.com/patent/CN112930544B/en">China</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="tools">
+      <h2 id="tools">Lorcana tools</h2>
+      <ul class="tools">
+        <li><a href="/lorcana/events/"><b>Events</b><span>Live standings, pairings and tiebreakers for big tournaments.</span></a></li>
+        <li><a href="/lorcana/events-calendar"><b>Events calendar</b><span>Challenges, qualifiers, championships and set releases for the next 12 months.</span></a></li>
+        <li><a href="/illumineers-digest/"><b>Illumineers Digest</b><span>Tournament results, news and community highlights, every week.</span></a></li>
+        <li><a href="/lorcana/worlds-hub"><b>Worlds 2026 hub</b><span>Final standings, every player's record and their decklists.</span></a></li>
+        <li><a href="/lorcana/walk"><b>Walk to Milwaukee</b><span>My team is walking from St. Louis to DLC Milwaukee, one day at a time.</span></a></li>
+      </ul>
+      <p class="more"><a href="/lorcana/">All Lorcana tools</a></p>
+    </section>
+
+    <section aria-labelledby="github">
+      <h2 id="github">Recent GitHub work</h2>
+      <ul class="commits" id="commits"><li class="muted">Loading recent commits…</li></ul>
+      <p class="more"><a href="https://github.com/clesiemo3?tab=repositories">All repositories</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Not affiliated with Disney or Ravensburger.</p>
+    <p>Visits are counted with Cloudflare Web Analytics, which doesn't use cookies.</p>
+  </footer>
+</div>
+
+<script>
+(async () => {
+  const USER = "clesiemo3", KEY = "commits-v1", list = document.getElementById("commits");
+  const api = async (path) => {
+    const res = await fetch("https://api.github.com/" + path);
+    if (!res.ok) throw new Error(res.status);
+    return res.json();
+  };
+  // GitHub allows 60 of these requests an hour per visitor, so keep the answer for this tab for 10 minutes.
+  const cached = () => {
+    try {
+      const c = JSON.parse(sessionStorage.getItem(KEY));
+      return c && Date.now() - c.at < 6e5 ? c.commits : null;
+    } catch { return null; }
+  };
+  const load = async () => {
+    const repos = (await api(`users/${USER}/repos?type=owner&sort=pushed&per_page=10`)).filter((r) => !r.fork).slice(0, 3);
+    const lists = await Promise.all(repos.map(async (r) =>
+      (await api(`repos/${USER}/${r.name}/commits?author=${USER}&per_page=6`)).map((c) => ({
+        repo: r.name, url: c.html_url, date: c.commit.author.date, text: c.commit.message.split("\n")[0],
+      }))));
+    const commits = lists.flat().sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
+    try { sessionStorage.setItem(KEY, JSON.stringify({ at: Date.now(), commits })); } catch {}
+    return commits;
+  };
+  const make = (tag, props, ...kids) => {
+    const el = Object.assign(document.createElement(tag), props);
+    el.append(...kids);
+    return el;
+  };
+  const note = (text) => list.replaceChildren(make("li", { className: "muted" }, text));
+  try {
+    const commits = cached() || await load();
+    if (!commits.length) return note("No recent public commits.");
+    list.replaceChildren(...commits.map((c) => make("li", {},
+      make("a", { href: c.url }, c.text),
+      make("p", {}, `${c.repo}, `, make("time", { dateTime: c.date },
+        new Date(c.date).toLocaleDateString(undefined, { dateStyle: "medium" }))))));
+  } catch {
+    note("Couldn't load commits from GitHub right now.");
+  }
+})();
+</script>
+</body>
+</html>
