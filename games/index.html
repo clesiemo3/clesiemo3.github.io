@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games by Jimmy Moore</title>
+<meta name="description" content="Small browser games by Jimmy Moore. Free, with no ads.">
+<link rel="canonical" href="https://clesiemo3.com/games/">
+<style>
+  /* Same colours as the home page. */
+  :root {
+    color-scheme: light dark;
+    --bg: #faf8f4; --text: #1f1d1a; --muted: #6b665e; --border: #e6e1d8; --accent: #6a3fa0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15131a; --text: #ece8f1; --muted: #a29cab; --border: #332e3b; --accent: #c3a3ec; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  .page { max-width: 1040px; margin: 0 auto; padding: 32px 20px; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .home { display: inline-block; padding: 8px 0; font-weight: 600; }
+  h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); line-height: 1.05; letter-spacing: -.03em; margin: 12px 0 0; }
+  h2 { font-size: 1.4rem; line-height: 1.2; margin: 0; color: var(--accent); }
+  p { margin: 0; }
+  .intro { font-size: 1.1rem; margin-top: 14px; }
+  ul { list-style: none; margin: 36px 0 0; padding: 0; display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+  li a { display: block; height: 100%; color: inherit; text-decoration: none; border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
+  li a:hover h2 { text-decoration: underline; }
+  .art { display: flex; align-items: flex-end; justify-content: center; padding: 28px 16px; }
+  .art svg { flex: 0 1 72px; min-width: 0; }
+  .text { padding: 16px 20px 20px; }
+  .text p { margin-top: 6px; }
+  .facts { color: var(--muted); font-size: .92rem; }
+</style>
+</head>
+<body>
+<div class="page">
+  <a class="home" href="/">Jimmy Moore</a>
+  <h1>Games</h1>
+  <p class="intro">Small games I made for friends. They run in your browser, free and with no ads.</p>
+  <ul>
+    <!-- One <li> per public game. Private games never go here. -->
+    <li><a href="/games/catnap-quilt/">
+      <div class="art" style="background:#173b3a"><svg viewBox="8 8 86 86" aria-hidden="true"><g class="cat"><ellipse cx="52" cy="87" rx="36" ry="5" fill="#000" opacity=".16"/>
+    <path d="M51 14C76 13 90 31 89 54C88 77 73 87 50 87C27 87 13 75 13 53C13 31 28 15 51 14Z" fill="#ab8f6c"/><path d="M50 17Q47 27 51 34M65 21Q59 30 61 38M78 33Q69 38 69 46" stroke="#4d3b2d" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M85 47Q77 50 76 57M58 40Q57 47 61 52" stroke="#4d3b2d" stroke-width="4.500" fill="none" stroke-linecap="round"/><path d="M51 14C76 13 90 31 89 54C88 77 73 87 50 87C27 87 13 75 13 53C13 31 28 15 51 14Z" fill="none" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M87 60C87 80 65 91 40 84C32 82 31 73 40 73C56 77 68 73 74 60" fill="#ab8f6c" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 85.500C43 85.500 35 83.500 34 79C34 74.500 40 74 45 75L50 76Z" fill="#4d3b2d"/>
+    <path d="M17 51L16 30L29 38Q37 35 45 38L58 30L57 51Q58 70 37 71Q16 70 17 51Z" fill="#ab8f6c"/><path d="M26 66Q31 60 37 61Q43 60 48 66Q43 71 37 71Q31 71 26 66Z" fill="#f7ead4"/><path d="M29 41L31 47M35 39L35.500 46M40 39L39.500 46M46 41L44 47M18 55L23 53M56 55L51 53M18 61L23 60M56 61L51 60" stroke="#4d3b2d" stroke-width="2.600" stroke-linecap="round"/><path d="M17 51L16 30L29 38Q37 35 45 38L58 30L57 51Q58 70 37 71Q16 70 17 51Z" fill="none" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M23 56Q28 61 32 56M42 56Q46 61 51 56" stroke="#2b2a33" stroke-width="2.800" fill="none" stroke-linecap="round"/><path d="M34 61.500H40L37 65Z" fill="#dd7280"/>
+    <path d="M22 63H27M47 63H52" stroke="#e98f98" stroke-width="3.500" opacity=".55" stroke-linecap="round"/><path d="M34 67.500H41V70.500Q41 75 37.500 75Q34 75 34 70.500Z" fill="#f08a9b" stroke="#2b2a33" stroke-width="1.600"/></g></svg><svg viewBox="8 8 86 86" aria-hidden="true"><g class="cat"><ellipse cx="52" cy="87" rx="36" ry="5" fill="#000" opacity=".16"/>
+    <path d="M51 14C76 13 90 31 89 54C88 77 73 87 50 87C27 87 13 75 13 53C13 31 28 15 51 14Z" fill="#fdf8ef"/><path d="M54 15Q74 15 84 34L70 45Q60 34 54 15Z" fill="#2f2b30"/><path d="M71 20Q79 25 84 34L65 47Q60 42 60 36Z" fill="#cf7f3d"/><path d="M84 34Q90 46 88 60L72 62Q64 56 65 47Z" fill="#2f2b30"/><path d="M88 50Q89 57 87 64L70 62L70 56Z" fill="#cf7f3d"/><path d="M51 14C76 13 90 31 89 54C88 77 73 87 50 87C27 87 13 75 13 53C13 31 28 15 51 14Z" fill="none" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M87 60C87 80 65 91 40 84C32 82 31 73 40 73C56 77 68 73 74 60" fill="#fdf8ef" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 85.500C43 85.500 35 83.500 34 79C34 74.500 40 74 45 75L50 76Z" fill="#2f2b30"/>
+    <path d="M17 51L16 30L29 38Q37 35 45 38L58 30L57 51Q58 70 37 71Q16 70 17 51Z" fill="#fdf8ef"/><path d="M17 31L29 38L36 36L34 50L33 60L20 63Q17 58 17 51Z" fill="#2f2b30"/><path d="M57 31L45 38L41 37L42 50L42 60L54 61Q57 56 57 51Z" fill="#2f2b30"/><path d="M57 31L45 38L42 37L43 43L57 45Z" fill="#cf7f3d"/><path d="M33 40L37 40L37 61L35 69Q24 68 20 61L33 60Z" fill="#cf7f3d"/><path d="M17 51L16 30L29 38Q37 35 45 38L58 30L57 51Q58 70 37 71Q16 70 17 51Z" fill="none" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M23 56Q28 61 32 56M42 56Q46 61 51 56" stroke="#fff3dc" stroke-width="2.800" fill="none" stroke-linecap="round"/><path d="M34 61.500H40L37 65Z" fill="#dd7280"/>
+    <path d="M22 63H27M47 63H52" stroke="#e98f98" stroke-width="3.500" opacity=".55" stroke-linecap="round"/></g></svg><svg viewBox="8 8 86 86" aria-hidden="true"><g class="cat"><ellipse cx="52" cy="87" rx="36" ry="5" fill="#000" opacity=".16"/>
+    <path d="M51 14C76 13 90 31 89 54C88 77 73 87 50 87C27 87 13 75 13 53C13 31 28 15 51 14Z" fill="#cf7a35"/><path d="M53 47Q64 41 70 50Q75 61 68 73Q58 77 50 74Z" fill="#fdf8ef"/><path d="M66 20Q75 25 80 34M60 28Q69 31 74 39" stroke="#a9571f" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M51 14C76 13 90 31 89 54C88 77 73 87 50 87C27 87 13 75 13 53C13 31 28 15 51 14Z" fill="none" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M87 60C87 80 65 91 40 84C32 82 31 73 40 73C56 77 68 73 74 60" fill="#cf7a35" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 85.500C43 85.500 35 83.500 34 79C34 74.500 40 74 45 75L50 76Z" fill="#b8652a"/>
+    <path d="M17 51L16 30L29 38Q37 35 45 38L58 30L57 51Q58 70 37 71Q16 70 17 51Z" fill="#cf7a35"/><path d="M37 41L41 54L56 58Q54 70 37 70Q20 70 18 58L33 54Z" fill="#fdf8ef"/><path d="M30 41L31 46M44 41L43 46" stroke="#a9571f" stroke-width="2.600" stroke-linecap="round"/><ellipse cx="31" cy="66" rx="4.200" ry="3" fill="#d98f52"/><ellipse cx="43" cy="66" rx="4.200" ry="3" fill="#d98f52"/><path d="M17 51L16 30L29 38Q37 35 45 38L58 30L57 51Q58 70 37 71Q16 70 17 51Z" fill="none" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M23 56Q28 61 32 56M42 56Q46 61 51 56" stroke="#2b2a33" stroke-width="2.800" fill="none" stroke-linecap="round"/><path d="M34 61.500H40L37 65Z" fill="#dd7280"/>
+    <path d="M22 63H27M47 63H52" stroke="#e98f98" stroke-width="3.500" opacity=".55" stroke-linecap="round"/></g></svg><svg viewBox="8 8 86 86" aria-hidden="true"><g class="cat"><ellipse cx="52" cy="87" rx="36" ry="5" fill="#000" opacity=".16"/>
+    <path d="M50 12L56 15L63 13L67 18L75 19L77 26L84 29L84 36L90 41L88 48L92 55L87 61L88 69L81 73L77 81L69 82L61 88L52 86L43 89L36 84L27 83L23 76L15 71L15 63L10 56L13 48L11 40L17 35L18 27L26 24L30 17L38 17L43 12Z" fill="#383034"/><path d="M52 20L55 29M64 22L65 31M75 30L73 39M83 42L78 49M80 55L74 59" stroke="#66504a" stroke-width="3" stroke-linecap="round"/><path d="M62 47L66 42L68 47L73 46L70 52L72 57L65 55L61 58L62 52Z" fill="#cdac8b"/><path d="M50 12L56 15L63 13L67 18L75 19L77 26L84 29L84 36L90 41L88 48L92 55L87 61L88 69L81 73L77 81L69 82L61 88L52 86L43 89L36 84L27 83L23 76L15 71L15 63L10 56L13 48L11 40L17 35L18 27L26 24L30 17L38 17L43 12Z" fill="none" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M89 58L92 66L87 70L87 78L79 79L76 86L67 85L60 91L52 87L43 90L36 86L29 85L31 79L28 74L36 73L43 70L51 74L60 72L68 69L75 60" fill="#383034" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M17 49L15 28L29 37Q37 34 45 37L59 28L57 49L61 55L57 58L58 64L50 67L45 72L37 71L29 72L24 67L16 64L17 58L13 55Z" fill="#383034"/><path d="M20 35L22 45L27 40ZM54 35L52 45L47 40Z" fill="#66504a"/><path d="M17 49L15 28L29 37Q37 34 45 37L59 28L57 49L61 55L57 58L58 64L50 67L45 72L37 71L29 72L24 67L16 64L17 58L13 55Z" fill="none" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M23 56Q28 61 32 56M42 56Q46 61 51 56" stroke="#dfe08a" stroke-width="2.800" fill="none" stroke-linecap="round"/><path d="M34 61.500H40L37 65Z" fill="#dd7280"/>
+    <path d="M22 63H27M47 63H52" stroke="#e98f98" stroke-width="3.500" opacity=".55" stroke-linecap="round"/></g></svg><svg viewBox="6 2 88 96" aria-hidden="true"><g class="dog"><ellipse cx="50" cy="92" rx="34" ry="4.500" fill="#000" opacity=".18"/><path d="M24 91Q22 66 36 62H64Q78 66 76 91Z" fill="#35323b" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M31 70Q50 79 69 70L68 77Q50 86 32 77Z" fill="#c8443f" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50" cy="83" r="4.500" fill="#f6e3a1" stroke="#2b2a33" stroke-width="2"/>
+    <path d="M27 34L25 7L42 23H58L75 7L73 34Q78 48 73 58L70 79L62 73L57 84L50 76L43 84L38 73L30 79L27 58Q22 48 27 34Z" fill="#35323b" stroke="#2b2a33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M31 25L30 16L37 24ZM69 25L70 16L63 24Z" fill="#6d5a62"/>
+    <circle cx="39" cy="42" r="5" fill="#f4e3c0"/><circle cx="40" cy="43" r="2.600" fill="#1d1a20"/><circle cx="61" cy="42" r="5" fill="#f4e3c0"/><circle cx="62" cy="43" r="2.600" fill="#1d1a20"/><path d="M28 32L33 36L31 39L40 38L46 41L43 32L34 28ZM72 32L67 36L69 39L60 38L54 41L57 32L66 28Z" fill="#59545f"/>
+    <path d="M42 52L31 72L39 67L43 78L50 70L57 78L61 67L69 72L58 52Z" fill="#59545f"/><ellipse cx="50" cy="52" rx="7.500" ry="5.500" fill="#16141a"/></g></svg></div>
+      <div class="text"><h2>Catnap Quilt</h2>
+        <p>Find every sleepy cat its own patch of the quilt, and keep them away from the dogs.</p>
+        <p class="facts">Logic puzzle. A new quilt every day.</p></div>
+    </a></li>
+  </ul>
+</div>
+</body>
+</html>
